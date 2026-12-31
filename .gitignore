@@ -1,0 +1,13 @@
+# Android build outputs (not needed in this APK-download repository)
+/build/
+/app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+/local.properties
+/.gradle/
+/.idea/
+.DS_Store
+Thumbs.db

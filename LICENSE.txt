@@ -1,0 +1,5 @@
+This repository is for distributing EveryJuan IPTV release APK files.
+
+Unless a separate license is included with a specific file, no license or permission
+to copy, modify, redistribute, or reuse the EveryJuan IPTV app or its branding is
+granted by this repository.
